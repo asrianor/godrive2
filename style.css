@@ -1,14 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Playfair+Display:wght@700;900&display=swap');
 
 :root {
-    --primary: hsl(199, 95%, 48%);
-    --secondary: hsl(158, 95%, 48%);
-    --accent: hsl(35, 100%, 55%);
-    --bg-dark: #0f172a;
-    --card-bg: rgba(30, 41, 59, 0.7);
-    --text-white: #f8fafc;
-    --text-dim: #94a3b8;
-    --glow: 0 0 20px rgba(14, 165, 233, 0.3);
+    --primary: hsl(199, 95%, 40%);
+    --secondary: hsl(199, 80%, 30%);
+    --accent: hsl(35, 100%, 45%);
+    --bg-light: #ffffff;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --text-main: #0f172a;
+    --text-dim: #475569;
+    --glow: 0 10px 40px rgba(14, 165, 233, 0.15);
 }
 
 * {
@@ -19,14 +19,14 @@
 
 body {
     font-family: 'Outfit', sans-serif;
-    background-color: var(--bg-dark);
-    color: var(--text-white);
+    background-color: var(--bg-light);
+    color: var(--text-main);
     height: 100vh;
     overflow: hidden;
     background-image:
-        radial-gradient(at 0% 0%, hsla(217, 100%, 50%, 0.15) 0, transparent 50%),
-        radial-gradient(at 100% 0%, hsla(199, 100%, 50%, 0.15) 0, transparent 50%),
-        radial-gradient(at 50% 100%, hsla(158, 100%, 50%, 0.1) 0, transparent 50%);
+        radial-gradient(at 0% 0%, hsla(199, 100%, 50%, 0.05) 0, transparent 50%),
+        radial-gradient(at 100% 0%, hsla(158, 100%, 50%, 0.05) 0, transparent 50%),
+        radial-gradient(at 50% 100%, hsla(35, 100%, 50%, 0.03) 0, transparent 50%);
 }
 
 #presentation {
@@ -61,7 +61,7 @@ h1 {
     font-size: 4rem;
     line-height: 1.1;
     margin-bottom: 2rem;
-    background: linear-gradient(to right, #fff, var(--primary));
+    background: linear-gradient(to right, var(--text-main), var(--primary));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -100,7 +100,7 @@ h2::after {
     background: var(--card-bg);
     padding: 2.5rem;
     border-radius: 24px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(14, 165, 233, 0.1);
     backdrop-filter: blur(12px);
     transition: all 0.3s ease;
 }
@@ -141,9 +141,9 @@ h2::after {
     width: 60px;
     height: 60px;
     border-radius: 50%;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    background: rgba(255, 255, 255, 0.05);
-    color: white;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    background: rgba(0, 0, 0, 0.05);
+    color: var(--text-main);
     cursor: pointer;
     display: flex;
     align-items: center;

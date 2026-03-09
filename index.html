@@ -18,7 +18,34 @@
             <p class="subtitle">Panduan Langkah-demi-langkah Mengatur Google Drive untuk Pelaporan Digital.</p>
         </section>
 
-        <!-- Slide 2: Login -->
+        <!-- Slide 2: Pokok Bahasan -->
+        <section class="slide">
+            <h2><i class="fas fa-list-ol"></i> Pokok Bahasan</h2>
+            <div class="grid">
+                <div class="card">
+                    <i class="fas fa-user-gear"></i>
+                    <h3>1. Akses & Konfigurasi</h3>
+                    <p>Langkah awal login dan pengaturan akun Google Drive.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-sitemap"></i>
+                    <h3>2. Struktur Folder</h3>
+                    <p>Membangun arsitektur folder yang rapi dan terstandarisasi.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-share-nodes"></i>
+                    <h3>3. Manajemen Akses</h3>
+                    <p>Setting hak akses link untuk kemudahan verifikasi.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>4. Sinkronisasi & Otomasi</h3>
+                    <p>Integrasi desktop dan otomasi folder berbasis script.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Login -->
         <section class="slide">
             <h2><i class="fas fa-sign-in-alt"></i> 1. Memulai</h2>
             <div class="grid">
@@ -35,23 +62,41 @@
             </div>
         </section>
 
-        <!-- Slide 3: Folder Architecture -->
+        <!-- Slide 4: Folder Architecture -->
         <section class="slide">
             <h2><i class="fas fa-folder-tree"></i> 2. Arsitektur Folder</h2>
-            <p class="subtitle">Buat struktur folder yang rapi untuk memudahkan pencarian data.</p>
-            <div class="card" style="max-width: 600px; margin: 0 auto; background: rgba(14, 165, 233, 0.1);">
-                <code style="color: var(--primary); font-family: monospace; font-size: 1.1rem;">
-                    [Tahun] Administrasi 2026<br>
-                    ├── Surat Kedinasan<br>
-                    ├── SPJK Kegiatan<br>
-                    └── Sertifikat & Pelatihan
+            <p class="subtitle">Struktur folder standar untuk pelaporan digital E-Kinerja.</p>
+            <div class="card"
+                style="max-width: 600px; margin: 0 auto; background: rgba(14, 165, 233, 0.05); text-align: left;">
+                <code
+                    style="color: var(--primary); font-family: 'Courier New', monospace; font-size: 1.1rem; line-height: 1.5;">
+                    [Tahun] Pelaporan<br>
+                    ├── [01] Kinerja Utama<br>
+                    │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── Rencana Kerja<br>
+                    │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── Laporan Bulanan<br>
+                    └── [02] Bukti Tambahan<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── Sertifikat & Piagam
                 </code>
             </div>
         </section>
 
-        <!-- Slide 4: Upload & Sharing -->
+        <!-- Slide 5: Prompt AI Struktur -->
         <section class="slide">
-            <h2><i class="fas fa-share-nodes"></i> 3. Upload & Berbagi</h2>
+            <h2><i class="fas fa-comment-dots"></i> 3. Prompt AI</h2>
+            <p class="subtitle">Contoh prompt AI untuk membuat struktur folder di atas secara otomatis.</p>
+            <div class="card" style="border-left: 5px solid var(--primary); background: #f8fafc;">
+                <p style="color: var(--text-main); font-size: 1.1rem; line-height: 1.6;">
+                    "Tolong buatkan struktur folder Google Drive dengan folder utama bernama <b>'[2026] Pelaporan'</b>.
+                    Di dalamnya, buat dua folder: <b>'[01] Kinerja Utama'</b> (berisi folder: Rencana Kerja dan Laporan
+                    Bulanan)
+                    dan <b>'[02] Bukti Tambahan'</b> (berisi folder: Sertifikat & Piagam)."
+                </p>
+            </div>
+        </section>
+
+        <!-- Slide 6: Upload & Sharing -->
+        <section class="slide">
+            <h2><i class="fas fa-share-nodes"></i> 4. Upload & Berbagi</h2>
             <div class="grid">
                 <div class="card">
                     <i class="fas fa-cloud-arrow-up"></i>
@@ -66,9 +111,9 @@
             </div>
         </section>
 
-        <!-- Slide 5: Access Rights -->
+        <!-- Slide 7: Access Rights -->
         <section class="slide">
-            <h2><i class="fas fa-user-shield"></i> 4. Jenis Hak Akses</h2>
+            <h2><i class="fas fa-user-shield"></i> 5. Jenis Hak Akses</h2>
             <div class="grid">
                 <div class="card">
                     <i class="fas fa-eye"></i>
@@ -83,9 +128,9 @@
             </div>
         </section>
 
-        <!-- Slide 6: Efficiency -->
+        <!-- Slide 8: Shortcuts -->
         <section class="slide">
-            <h2><i class="fas fa-keyboard"></i> 5. Shortcuts</h2>
+            <h2><i class="fas fa-keyboard"></i> 6. Shortcuts</h2>
             <div class="grid">
                 <div class="card">
                     <h3>Folder Baru</h3>
@@ -102,9 +147,9 @@
             </div>
         </section>
 
-        <!-- Slide 7: Sync Desktop -->
+        <!-- Slide 9: Sync Desktop -->
         <section class="slide">
-            <h2><i class="fas fa-sync"></i> 6. Sinkronisasi Desktop</h2>
+            <h2><i class="fas fa-sync"></i> 7. Sinkronisasi Desktop</h2>
             <p class="subtitle">Instal Google Drive di PC/Laptop untuk akses file seperti di folder Windows.</p>
             <div class="card" style="text-align: center; border: 2px dashed var(--primary);">
                 <i class="fas fa-download"></i>
@@ -116,13 +161,16 @@
             </div>
         </section>
 
-        <!-- Slide 8: Automation -->
+        <!-- Slide 10: Script Automation -->
         <section class="slide">
-            <h2><i class="fas fa-terminal"></i> 7. Otomasi Script</h2>
-            <p class="subtitle">Buat folder otomatis sekaligus setting hak akses.</p>
+            <h2><i class="fas fa-terminal"></i> 8. Otomasi Script</h2>
+            <p class="subtitle">Buat folder otomatis sekaligus setting hak akses sesuai nama yang Anda inginkan.</p>
             <pre>
 function buatFolder() {
-  var folder = DriveApp.createFolder("Bukti-2026");
+  var nama = Browser.inputBox("Masukkan Nama Folder:");
+  if (nama == "cancel" || nama == "") return;
+  
+  var folder = DriveApp.createFolder(nama);
   folder.setSharing(
     DriveApp.Access.ANYONE_WITH_LINK,
     DriveApp.Permission.VIEW
@@ -136,6 +184,11 @@ function buatFolder() {
             <h2><i class="fas fa-check-double"></i> Selesai!</h2>
             <h1>Mari Berdigitalisasi.</h1>
             <p class="subtitle">Manajemen folder yang tepat adalah kunci efisiensi pelaporan digital Anda.</p>
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="https://asrianor.github.io/godrive/" class="badge"
+                    style="background: var(--text-dim); color: white; text-decoration: none; padding: 1rem 2rem; font-size: 1.1rem; display: inline-block;"><i
+                        class="fas fa-arrow-left"></i> Kembali ke Menu Utama</a>
+            </div>
         </section>
     </div>
 
